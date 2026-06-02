@@ -1,0 +1,47 @@
+{
+  "source_pdf": "scihub-under-the-hood-story.pdf",
+  "grounding_sources": [
+    "scihub-under-the-hood-story.pdf (voice/arc/tone)",
+    "meta/problem-statement-scihub-under-the-hood-19ll70u/GATE_VERDICT.md (factual detail)"
+  ],
+  "title": "Sci-Hub Under the Hood",
+  "subtitle": "An AI agent goes hunting for a secret back door, and brings back an honest map instead",
+  "load_bearing_message": "The premise was half-right: Sci-Hub IS a thin storefront over a giant vault of PDFs, and pieces of that vault leaked into daylight, but the vault was never given a doorknob. Every queryable DOI-to-PDF path that exists is just a disguised version of the public front door the agent already uses; every non-scrape path is a multi-terabyte mountain you can't carry. So keep the existing browser-scraping tool exactly as it is.",
+  "beats": [
+    {
+      "id": "01_the_ritual",
+      "name": "The paywall ritual and the current tool",
+      "page": 1,
+      "summary": "Every researcher hits a paywall, pastes a DOI into Sci-Hub, the paper appears. The agent's current tool (paper-download-hack) does the same: drives a real browser to Sci-Hub's front door and asks nicely.",
+      "explanation_file": "section_explanations/01_the_ritual.md"
+    },
+    {
+      "id": "02_the_hypothesis",
+      "name": "The tantalizing hypothesis (skip the storefront, talk to the vault)",
+      "page": 1,
+      "summary": "Sci-Hub is a thin storefront over a giant vault of PDFs. Could the agent skip the storefront and talk to the vault directly? Clean query, clean download, no flaky browser. To test honestly: three locked gates, fail any one and the quest ends.",
+      "explanation_file": "section_explanations/02_the_hypothesis.md"
+    },
+    {
+      "id": "03_gate1_windows",
+      "name": "Gate 1: Is there even a window into the vault?",
+      "page": 1,
+      "summary": "No official API/SDK/endpoint; Elbakyan keeps the engine room private on purpose (anti-mole). But two windows are cracked: the 2017 Elbakyan/@ringo_ring DOI-list tweet (62,835,101 DOIs, later past 88M) and the LibGen scimag torrent corpus (~81.5 TiB, filed by DOI). Officially blessed artifacts. Gate 1 creaks open.",
+      "explanation_file": "section_explanations/03_gate1_windows.md"
+    },
+    {
+      "id": "04_gate2_doors",
+      "name": "Gate 2: Is there a door you can actually walk through?",
+      "page": 1,
+      "summary": "A window is not a door. The DOI list is a checklist (boolean we-have-it, never gives the file). The SQL dump is pure metadata, does not contain the articles themselves. The torrent hoard has the PDFs filed by DOI but no search desk: to pull one paper you'd haul down its whole ~95 GiB torrent, and the corpus froze in late 2021. The third-party tools (SciDownl, scihub.py, PyPaperBot) all just scrape the front door under the hood. Gate 2 swings shut.",
+      "explanation_file": "section_explanations/04_gate2_doors.md"
+    },
+    {
+      "id": "05_verdict",
+      "name": "The verdict and the closing wink",
+      "page": 2,
+      "summary": "The hunt ends with an honest map, not treasure. Half-right premise; no doorknob. Recommendation writes itself: keep paper-download-hack as-is; it already uses the only door that opens. Rebuilding it would be the cardinal sin of touching what works. Closing wink: even with a magic door, the 2025 target paper (Tactile Elastography) almost certainly isn't in the vault, since Sci-Hub stopped accepting new arrivals in 2020.",
+      "explanation_file": "section_explanations/05_verdict.md"
+    }
+  ]
+}

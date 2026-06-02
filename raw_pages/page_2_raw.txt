@@ -1,0 +1,17 @@
+    The Verdict
+    The hunt ends not with treasure, but with an honest map. The hypothesis was half right:
+    yes, Sci-Hub is a thin shell over a vault, and yes, pieces of that vault have leaked into
+    daylight — but the vault was never given a doorknob. So the recommendation writes itself:
+    keep paper-download-hack exactly as it is. It already uses the only door that opens.
+    Rebuilding that same door and calling it “new” would be the cardinal sin of touching what
+    already works.
+    A closing wink: even if a magic back door did exist, our target paper — Tactile
+    Elastography (2025) — almost certainly isn’t in the vault anyway. Sci-Hub stopped
+    accepting new arrivals back in 2020. The treasure room is sealed, and the newest
+    treasures never made it inside.
+
+
+
+Investigated autonomously by a meta-generated, three-gate research workflow — Gate 1 PASS · Gate 2 FAIL · Gate 3 not
+            reached. Full cited evidence (8 candidate frameworks, source URLs) lives in GATE_VERDICT.md.
+

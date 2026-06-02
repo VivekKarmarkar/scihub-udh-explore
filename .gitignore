@@ -1,0 +1,48 @@
+# --- Audio files (the generated podcast + any narration) ---
+*.mp3
+*.wav
+*.m4a
+*.oga
+*.ogg
+*.flac
+*.aac
+
+# --- Large / generated binaries & environments ---
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.bin
+*.ckpt
+*.pt
+*.pth
+
+# Catch-all for oversized artifacts that shouldn't live in git
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# --- Secrets / credentials (defensive — none currently in repo) ---
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+service_account*.json
+*token*.json
+*secret*
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
